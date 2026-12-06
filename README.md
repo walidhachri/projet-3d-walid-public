@@ -134,7 +134,19 @@ Le PSNR moyen passe de 19,15 à 18,80 dB et le SSIM moyen de 0,558 à 0,523.
 
 
 
-Les expériences ci-dessus ont été exécutées sur Windows avec le profil CPU.
+\## Vérification sur Google Colab
 
-La vérification sur Colab ou Kaggle reste à faire.
+
+
+La génération de formes, l’entraînement des gaussiennes et l’évaluation
+
+de la compression ont été reproduits sur Google Colab en mode CPU.
+
+Le notebook utilise les vues de la basket déjà calibrées avec COLMAP sous Windows.
+
+Les temps de rendu indiqués dans ce README ont été mesurés sur le PC Windows.
+
+
+
+\[Notebook de vérification Colab](notebooks/Verification\_Projet6\_Walid\_Hachri.ipynb)
 
