@@ -1,0 +1,7 @@
+categorie,methode,nb_sorties_distinctes_evaluees,nb_test,chamfer_mmd,objets_couverts,couverture_pct
+chair,prototype,1,40,0.050650,1,2.5
+chair,pca,30,40,0.023081,11,27.5
+table,prototype,1,40,0.076463,1,2.5
+table,pca,30,40,0.024330,11,27.5
+sofa,prototype,1,40,0.026909,1,2.5
+sofa,pca,30,40,0.012967,13,32.5
