@@ -1,10 +1,11 @@
+from os import environ
 from pathlib import Path
 
 import numpy as np
 import pycolmap
 from PIL import Image
 
-capture = Path("runs/basket_20261206_151405")
+capture = Path(environ.get("BASKET_CAPTURE_DIR", "runs/basket_20261206_151405"))
 corrigees = capture / "vues_corrigees"
 scene = pycolmap.Reconstruction(str(corrigees / "sparse"))
 

@@ -1,10 +1,11 @@
+from os import environ
 from pathlib import Path
 
 import matplotlib.pyplot as plt
 import numpy as np
 import pycolmap
 
-capture = Path("runs/basket_20261206_151405")
+capture = Path(environ.get("BASKET_CAPTURE_DIR", "runs/basket_20261206_151405"))
 sortie = capture / "vues_corrigees"
 
 if not (sortie / "sparse" / "images.bin").is_file():

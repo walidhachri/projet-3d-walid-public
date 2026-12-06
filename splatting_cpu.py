@@ -1,3 +1,4 @@
+from os import environ
 from pathlib import Path
 from time import perf_counter
 
@@ -6,7 +7,7 @@ import numpy as np
 from scipy.spatial import cKDTree
 import torch
 
-CAPTURE = Path("runs/basket_20261206_151405")
+CAPTURE = Path(environ.get("BASKET_CAPTURE_DIR", "runs/basket_20261206_151405"))
 NB_GAUSSIENNES = 512
 ITERATIONS = 300
 
